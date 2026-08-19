@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard | EMFA{% endblock %}
+{% block content %}
+{% if summary %}
+<div class="d-flex flex-wrap gap-2 mb-4"><a class="btn btn-dark" href="{{ url_for('create_case') }}">Create Investigation Case</a><a class="btn btn-outline-dark" href="{{ url_for('evidence_import') }}">Import Authorized Evidence</a><a class="btn btn-outline-dark" href="{{ url_for('evidence_files') }}">View Evidence Files</a></div>
+<div class="row g-3 mb-4">
+  {% for label, key in [('Synthetic Records','total_messages'),('Encrypted Records','encrypted_messages'),('Plaintext Records','plaintext_messages'),('Deleted Records','deleted_messages'),('Attachments','attachments'),('Synthetic Users','users')] %}
+  <div class="col-6 col-lg-2"><div class="card metric p-3 h-100"><div class="small text-secondary">{{ label }}</div><div class="value">{{ summary[key] }}</div></div></div>
+  {% endfor %}
+</div>
+<div class="row g-3 mb-4">
+  {% for label, value in [('Cases', summary.evidence_cases), ('Evidence Files', summary.evidence_evidence_files), ('Imported Messages', summary.evidence_imported_messages), ('Duplicate Files', summary.evidence_duplicate_files), ('Duplicate Groups', summary.evidence_duplicate_groups), ('Integrity Verified', summary.evidence_integrity_verified)] %}
+  <div class="col-6 col-lg-2"><div class="card p-3"><div class="text-secondary">{{ label }}</div><div class="value">{{ value or 0 }}</div></div></div>
+  {% endfor %}
+  <div class="col-6 col-lg-2"><div class="card p-3"><div class="text-secondary">Integrity Violations</div><div class="value text-danger">{{ summary.evidence_integrity_violations or 0 }}</div></div></div>
+</div>
+<div class="row g-4">
+  <div class="col-lg-7"><div class="card p-4"><h2 class="h5">Message status distribution</h2><canvas width="620" height="240" data-chart data-labels='["Plaintext","Encrypted","Deleted"]' data-values='[{{ summary.plaintext_messages }},{{ summary.encrypted_messages }},{{ summary.deleted_messages }}]'></canvas></div></div>
+  <div class="col-lg-5"><div class="card p-4"><h2 class="h5">Synthetic integrity state</h2><p class="display-6 text-success">&#10003; {{ integrity.VerificationStatus if integrity else 'PENDING' }}</p><p class="text-secondary">A matching SHA-256 hash supports consistency of the synthetic evidence representation.</p></div></div>
+</div>
+{% else %}
+<div class="notice warning"><h2 class="h5">Connect the SQL Server database</h2><p>The interface is ready, but no evidence rows are available yet.</p><a class="btn btn-dark" href="{{ url_for('create_case') }}">Create Investigation Case</a></div>
+{% endif %}
+{% endblock %}

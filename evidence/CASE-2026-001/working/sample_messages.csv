@@ -1,0 +1,16 @@
+from,to,date,message,status,filename
+Alice,Bob,2026-08-01 09:00:00,Hey are we still on for the meeting?,delivered,
+Bob,Alice,2026-08-01 09:02:15,Yes confirmed for 10am,delivered,
+Alice,Charlie,2026-08-01 09:05:41,Can you send the project file?,delivered,
+Charlie,Alice,2026-08-01 09:07:13,Sure sending it now,delivered,project_report.pdf
+Bob,Charlie,2026-08-01 09:14:26,Did you get the file from Alice?,delivered,
+Charlie,Bob,2026-08-01 09:15:02,Yes got it thanks,delivered,
+Alice,Bob,2026-08-01 09:20:10,[ENCRYPTED MESSAGE - CONTENT UNAVAILABLE],encrypted,
+Bob,Alice,2026-08-01 09:21:45,[ENCRYPTED MESSAGE - CONTENT UNAVAILABLE],encrypted,
+Charlie,Alice,2026-08-01 09:30:00,This message was deleted,deleted,
+Alice,Charlie,2026-08-01 09:35:12,Let's meet at the cafe at 5,delivered,
+Bob,Charlie,2026-08-01 10:02:33,Attaching the notes from today,delivered,project_notes.txt
+Charlie,Bob,2026-08-01 10:05:19,Got it reviewing now,delivered,
+Alice,Bob,2026-08-02 08:15:00,Morning! Quick update on the case,delivered,
+Bob,Alice,2026-08-02 08:20:44,Thanks, will check it out,delivered,
+Charlie,Alice,2026-08-02 08:45:12,Backup of the report attached,delivered,backup_file.pdf

@@ -1,0 +1,10 @@
+:root { --ink: #102a43; --muted: #627d98; --paper: #f4f7f9; --line: #d9e2ec; --signal: #0b7285; --warning: #b45309; --danger: #b42318; }
+body { background: var(--paper); color: var(--ink); font-family: "Segoe UI", sans-serif; }
+.navbar { background: #102a43; } .navbar-brand { letter-spacing: .08em; }
+.hero { background: linear-gradient(120deg, #dff6f0, #f4f7f9 55%, #ffe8cc); border-bottom: 1px solid var(--line); }
+.card { border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 16px rgba(16,42,67,.06); }
+.metric { border-top: 4px solid var(--signal); } .metric .value { font-size: 2rem; font-weight: 700; }
+.table thead { background: #e8eef3; } .badge-encrypted { background: #9f1239; } .badge-plaintext { background: #087f5b; } .badge-deleted { background: #b45309; }
+.notice { border-left: 4px solid var(--signal); background: white; padding: 1rem; } .warning { border-left-color: var(--warning); }
+.timeline-event { border-left: 3px solid var(--signal); padding: .6rem 1rem; margin: .7rem 0; background: white; }
+.hash { font-family: Consolas, monospace; font-size: .8rem; word-break: break-all; }

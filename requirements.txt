@@ -1,0 +1,7 @@
+Flask>=3.0
+SQLAlchemy>=2.0
+pyodbc>=5.0
+python-dotenv>=1.0
+cryptography>=42.0
+pandas>=2.0
+pytest>=8.0

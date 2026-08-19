@@ -1,0 +1,79 @@
+{
+  "export_source": "sample_synthetic_export",
+  "generated_for": "EMFA testing",
+  "messages": [
+    {
+      "id": 1,
+      "sender": "Alice",
+      "receiver": "Bob",
+      "timestamp": "2026-08-01T09:00:00",
+      "content": "Hey are we still on for the meeting?",
+      "status": "delivered",
+      "attachment": null
+    },
+    {
+      "id": 2,
+      "sender": "Bob",
+      "receiver": "Alice",
+      "timestamp": "2026-08-01T09:02:15",
+      "content": "Yes confirmed for 10am",
+      "status": "delivered",
+      "attachment": null
+    },
+    {
+      "id": 3,
+      "sender": "Charlie",
+      "receiver": "Alice",
+      "timestamp": "2026-08-01T09:07:13",
+      "content": "Sure sending it now",
+      "status": "delivered",
+      "attachment": "project_report.pdf"
+    },
+    {
+      "id": 4,
+      "sender": "Alice",
+      "receiver": "Bob",
+      "timestamp": "2026-08-01T09:20:10",
+      "content": null,
+      "status": "encrypted",
+      "attachment": null,
+      "ciphertext_available": true
+    },
+    {
+      "id": 5,
+      "sender": "Charlie",
+      "receiver": "Alice",
+      "timestamp": "2026-08-01T09:30:00",
+      "content": null,
+      "status": "deleted",
+      "attachment": null
+    },
+    {
+      "id": 6,
+      "sender": "Bob",
+      "receiver": "Charlie",
+      "timestamp": "2026-08-01T10:02:33",
+      "content": "Attaching the notes from today",
+      "status": "delivered",
+      "attachment": "project_notes.txt"
+    },
+    {
+      "id": 7,
+      "sender": "Alice",
+      "receiver": "Bob",
+      "timestamp": "2026-08-02T08:15:00",
+      "content": "Morning! Quick update on the case",
+      "status": "delivered",
+      "attachment": null
+    },
+    {
+      "id": 8,
+      "sender": "Charlie",
+      "receiver": "Alice",
+      "timestamp": "2026-08-02T08:45:12",
+      "content": "Backup of the report attached",
+      "status": "delivered",
+      "attachment": "backup_file.pdf"
+    }
+  ]
+}

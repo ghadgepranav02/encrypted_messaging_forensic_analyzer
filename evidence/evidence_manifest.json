@@ -1,0 +1,7 @@
+{
+  "case_id": "EMFA-DEMO-001",
+  "scope": "Synthetic educational evidence only",
+  "source": "generator/generate_evidence.py",
+  "real_services_accessed": false,
+  "real_private_keys_exposed": false
+}
